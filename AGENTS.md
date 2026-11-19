@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+Public marketing pages use separate TanStack routes for home, services, founder and contact, with a shared site shell; this preserves direct navigation and page-specific metadata.
