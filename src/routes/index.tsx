@@ -8,7 +8,7 @@ export const Route = createFileRoute("/")({
       { title: "T-Lab Custom Software | Intelligent Business Solutions" },
       { name: "description", content: "T-Lab builds thoughtful software, AI, data and automation solutions that make work simpler and create room for what comes next." },
       { property: "og:title", content: "T-Lab Custom Software | Intelligent Business Solutions" },
-      { property: "og:description", content: "Ideas are good. Intelligent execution is better. Explore software, AI, data and automation with T-Lab." },
+      { property: "og:description", content: "Ideas are good. Simpler by design. Explore software, AI, data and automation with T-Lab." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
