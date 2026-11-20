@@ -328,6 +328,8 @@
 .contact-page-copy > p:not(.hero-overline) { max-width: 480px; margin: 0; color: oklch(0.82 0.012 88); font-size: 14px; line-height: 1.8; }
 .contact-email { margin-top: 28px; }
 .contact-small-note { display: block; margin-top: 12px; color: oklch(0.72 0.016 250); font-size: 10px; }
+.contact-email-address { width: fit-content; color: var(--signal); text-decoration: underline; text-underline-offset: 3px; }
+.contact-email-address:hover { color: var(--paper); }
 .contact-side-note { position: relative; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: 48px; overflow: hidden; background: var(--signal); color: var(--ink); }
 .contact-side-mark { position: relative; z-index: 1; display: grid; width: 54px; height: 54px; place-items: center; border: 1px solid color-mix(in oklab, var(--ink) 26%, transparent); }
 .contact-side-note > p:not(.contact-side-large) { margin: 35px 0 0; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }

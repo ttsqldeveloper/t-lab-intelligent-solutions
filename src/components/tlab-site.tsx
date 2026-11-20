@@ -274,8 +274,8 @@ export function ContactPage() {
           <p className="hero-overline"><span className="status-dot" />Good work begins with a conversation</p>
           <h1>What could work<br /><span>better for you?</span></h1>
           <p>Tell us what you’re building, what feels stuck, or what you’d love to make possible. We’ll start with the problem and take it from there.</p>
-          <a className="button button-primary contact-email" href="mailto:?subject=Let%E2%80%99s%20talk%20about%20my%20idea">Start an email <ArrowUpRight aria-hidden="true" size={18} /></a>
-          <span className="contact-small-note">Your email app will open with a new draft.</span>
+          <a className="button button-primary contact-email" href="mailto:tebohosrmoloi@gmail.com?subject=Let%E2%80%99s%20talk%20about%20my%20idea">Email T-Lab <ArrowUpRight aria-hidden="true" size={18} /></a>
+          <a className="contact-small-note contact-email-address" href="mailto:tebohosrmoloi@gmail.com">tebohosrmoloi@gmail.com</a>
         </div>
         <div className="contact-side-note"><span className="contact-side-mark"><Braces aria-hidden="true" size={30} strokeWidth={1.3} /></span><p>Have a rough idea?</p><p className="contact-side-large">That’s a<br />great place<br />to start.</p><span className="contact-side-hashtag">#BuildingFirmOfTheFuture</span></div>
       </section>
