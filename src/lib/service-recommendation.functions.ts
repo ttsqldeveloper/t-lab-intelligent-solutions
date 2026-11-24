@@ -1,4 +1,4 @@
-import { createServerFn, getRequestHeader } from "@tanstack/react-start";
+import { createServerFn } from "@tanstack/react-start";
 
 import { recommendationInputSchema } from "./service-divisions";
 import { createServiceRecommendation } from "./service-recommendation.server";
@@ -15,7 +15,6 @@ export const recommendServiceDivision = createServerFn({ method: "POST" })
       const recommendation = await createServiceRecommendation(
         data.challenge,
         lovableApiKey,
-        getRequestHeader("X-Lovable-AIG-Run-ID"),
       );
       return { ok: true as const, recommendation };
     } catch (error) {

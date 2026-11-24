@@ -6,7 +6,7 @@ export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
       { title: "Services | T-Lab Custom Software" },
-      { name: "description", content: "Explore T-Lab’s custom software, AI and machine learning, data engineering and analytics, and enterprise automation services." },
+      { name: "description", content: "Explore T-Lab’s four service divisions and use the AI-powered service finder to get a tailored recommendation and inquiry draft." },
       { property: "og:title", content: "Intelligent Business Solutions | T-Lab Services" },
       { property: "og:description", content: "Software, AI, data and automation—joined up around real business needs." },
       { property: "og:type", content: "website" },

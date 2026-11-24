@@ -16,43 +16,21 @@ import type { LucideIcon } from "lucide-react";
 
 import founderPortrait from "@/assets/teboho-moloi.jpg.asset.json";
 import tlabLogo from "@/assets/tlab-logo.png.asset.json";
+import { ServiceRecommender } from "@/components/service-recommender";
+import { serviceDivisions, type ServiceDivisionId } from "@/lib/service-divisions";
 
-const services: Array<{
-  number: string;
-  title: string;
-  description: string;
-  detail: string;
-  icon: LucideIcon;
-}> = [
-  {
-    number: "01",
-    title: "Custom software development",
-    description: "Digital products designed around the way your business really works.",
-    detail: "Websites · Enterprise applications · Mobile apps · APIs",
-    icon: Code2,
-  },
-  {
-    number: "02",
-    title: "AI & machine learning",
-    description: "Turn patterns in your data into sharper decisions and smarter workflows.",
-    detail: "Predictive modelling · Classification · Intelligent automation",
-    icon: Blocks,
-  },
-  {
-    number: "03",
-    title: "Data engineering & analytics",
-    description: "Build a reliable path from disconnected data to clear answers.",
-    detail: "Database architecture · ETL pipelines · Dashboards · BI",
-    icon: ChartNoAxesCombined,
-  },
-  {
-    number: "04",
-    title: "Enterprise automation",
-    description: "Give repetitive processes less room to slow good people down.",
-    detail: "Workflow automation · Document processing · System integration",
-    icon: Workflow,
-  },
-];
+const serviceIcons: Record<ServiceDivisionId, LucideIcon> = {
+  "custom-software-development": Code2,
+  "ai-machine-learning": Blocks,
+  "data-engineering-analytics": ChartNoAxesCombined,
+  "enterprise-automation": Workflow,
+};
+
+const services = serviceDivisions.map((division, index) => ({
+  ...division,
+  number: String(index + 1).padStart(2, "0"),
+  icon: serviceIcons[division.id],
+}));
 
 const navigation = [
   { label: "Home", to: "/" as const },
@@ -135,7 +113,7 @@ function SectionIntro({ index, label, title }: { index: string; label: string; t
 function ServiceCard({ service }: { service: (typeof services)[number] }) {
   const Icon = service.icon;
   return (
-    <article className="service-card">
+    <article className="service-card" id={`service-${service.id}`}>
       <div className="service-card-top">
         <span className="service-number">{service.number}</span>
         <Icon aria-hidden="true" className="service-icon" size={22} strokeWidth={1.6} />
@@ -220,6 +198,15 @@ export function ServicesPage() {
         <p className="hero-overline"><span className="status-dot" />Where ideas meet implementation</p>
         <h1>Technology that<br /><span>works harder for you.</span></h1>
         <p>From the first sketch to the last data point, T-Lab brings software, AI, data and automation together around real business needs.</p>
+        <a className="text-link text-link-light service-finder-hero-link" href="#service-finder">Find your best fit <ArrowDownRight aria-hidden="true" size={16} /></a>
+      </section>
+      <section className="service-finder-section" id="service-finder">
+        <div className="service-finder-intro">
+          <span className="section-kicker"><span>AI</span>Service finder</span>
+          <h2>Turn a business challenge into a clear next step.</h2>
+          <p>Describe what’s getting in the way. Get a T-Lab division recommendation and an inquiry draft you can shape before sending.</p>
+        </div>
+        <ServiceRecommender />
       </section>
       <section className="services-page-section">
         <SectionIntro index="01" label="Our capabilities" title="Four disciplines. One joined-up approach." />

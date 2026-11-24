@@ -57,7 +57,7 @@ export async function createServiceRecommendation(
     return recommendation;
   } catch (error) {
     if (NoObjectGeneratedError.isInstance(error)) {
-      const recovered = parseFallbackOutput(error.text);
+      const recovered = typeof error.text === "string" ? parseFallbackOutput(error.text) : null;
       if (recovered) return recovered;
       throw new Error("The recommendation could not be formatted. Please review your description and try again.");
     }
