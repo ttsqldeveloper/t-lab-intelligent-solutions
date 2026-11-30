@@ -29,6 +29,6 @@ use the editor.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
 
-Public marketing pages use separate TanStack routes for home, services, founder and contact, with a shared site shell; this preserves direct navigation and page-specific metadata.
+Public marketing pages use separate TanStack routes for home, services, founder, funder and contact, with a shared site shell; this preserves direct navigation and page-specific metadata.
 
 AI Gateway calls use client-importable TanStack server-function wrappers and isolated server-only helpers, keeping prompts and credentials out of browser code.

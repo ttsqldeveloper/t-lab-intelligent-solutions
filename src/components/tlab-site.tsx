@@ -35,6 +35,7 @@ const services = serviceDivisions.map((division, index) => ({
 const navigation = [
   { label: "Home", to: "/" as const },
   { label: "Services", to: "/services" as const },
+  { label: "For funders", to: "/funder" as const },
   { label: "Our founder", to: "/about" as const },
   { label: "Contact", to: "/contact" as const },
 ];
@@ -267,6 +268,85 @@ export function ContactPage() {
         <div className="contact-side-note"><span className="contact-side-mark"><Braces aria-hidden="true" size={30} strokeWidth={1.3} /></span><p>Have a rough idea?</p><p className="contact-side-large">That’s a<br />great place<br />to start.</p><span className="contact-side-hashtag">#BuildingFirmOfTheFuture</span></div>
       </section>
       <ContactStrip compact />
+    </SiteLayout>
+  );
+}
+
+export function FunderPage() {
+  return (
+    <SiteLayout>
+      <section className="inner-hero funder-hero">
+        <div className="funder-hero-copy">
+          <p className="hero-overline"><span className="status-dot" />A board-level view of T-Lab</p>
+          <h1>T-Lab builds<br /><span>better ways to work.</span></h1>
+          <p>We turn business challenges into purposeful software, AI, data and automation—designed around the people and processes that make an organization work.</p>
+          <Link className="button button-primary funder-hero-cta" to="/contact">Discuss a business priority <ArrowUpRight aria-hidden="true" size={17} /></Link>
+        </div>
+        <div className="funder-hero-capabilities" aria-label="T-Lab capabilities">
+          {services.map((service) => {
+            const Icon = service.icon;
+            return (
+              <div className="funder-capability" key={service.id}>
+                <span>{service.number}</span>
+                <Icon aria-hidden="true" size={18} strokeWidth={1.6} />
+                <strong>{service.title}</strong>
+              </div>
+            );
+          })}
+        </div>
+      </section>
+
+      <section className="funder-mission-band">
+        <p className="eyebrow">Our mission</p>
+        <h2>Make work simpler.<br /><span>Make progress practical.</span></h2>
+        <p>T-Lab explores better ways to work and builds intelligent business solutions that help organizations use technology with purpose. The starting point is not a trend—it is a real need, understood in its operating context.</p>
+      </section>
+
+      <section className="services-page-section funder-services-section">
+        <SectionIntro index="01" label="Service portfolio" title="Four capabilities. One business-first approach." />
+        <div className="service-grid service-grid-large">{services.map((service) => <ServiceCard key={service.number} service={service} />)}</div>
+      </section>
+
+      <section className="funder-value-band">
+        <div className="funder-value-inner">
+          <SectionIntro index="02" label="Potential organizational value" title="Technology should earn its place." />
+          <div className="funder-value-list">
+            <article>
+              <span>01</span>
+              <h3>Fit the way work happens</h3>
+              <p>Purpose-built applications and integrations can reflect an organization’s processes, systems and users rather than force a generic workflow.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>Make information more useful</h3>
+              <p>Reliable data foundations and clear analytics can help teams see what is happening and support better-informed decisions.</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>Free capacity for meaningful work</h3>
+              <p>Automation can reduce repetitive steps, giving people more room to focus on work that needs their judgment and expertise.</p>
+            </article>
+            <article>
+              <span>04</span>
+              <h3>Apply intelligence with intent</h3>
+              <p>AI and machine learning can be considered for defined needs such as prediction, classification and intelligent automation.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section className="funder-board-lens">
+        <div>
+          <p className="eyebrow">A practical starting point</p>
+          <h2>Begin with a priority.<br /><span>Agree what better looks like.</span></h2>
+        </div>
+        <p>A first discussion can clarify the business need, the current process, the available data and the constraints. From there, T-Lab and the organization can consider a proportionate next step and how its usefulness would be assessed.</p>
+      </section>
+
+      <section className="contact-strip contact-strip-compact funder-contact-strip">
+        <div><p className="eyebrow">The next step</p><h2>Let’s explore a business<br /><span>priority together.</span></h2></div>
+        <Link className="button button-light" to="/contact">Start a conversation <ArrowUpRight aria-hidden="true" size={17} /></Link>
+      </section>
     </SiteLayout>
   );
 }
