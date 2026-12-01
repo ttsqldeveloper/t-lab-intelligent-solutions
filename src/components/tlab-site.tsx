@@ -57,7 +57,7 @@ export function SiteHeader() {
               {item.label}
             </Link>
           ))}
-          <Link className="nav-contact" to="/contact">
+          <Link className="nav-contact" to="/contact" hash="contact-email">
             Start a conversation <ArrowUpRight aria-hidden="true" size={15} />
           </Link>
         </nav>
@@ -136,7 +136,7 @@ export function HomePage() {
             <h1>Ideas are good.<br /><span>Simpler by design.</span></h1>
             <p className="hero-description">We design and build thoughtful software, data and AI solutions that make work feel simpler—and create room for what comes next.</p>
             <div className="hero-actions">
-              <Link className="button button-primary" to="/contact">Let’s talk about your idea <ArrowUpRight aria-hidden="true" size={17} /></Link>
+              <Link className="button button-primary" to="/contact" hash="contact-email">Let’s talk about your idea <ArrowUpRight aria-hidden="true" size={17} /></Link>
               <Link className="text-link text-link-light" to="/services">Explore what we do <ArrowRight aria-hidden="true" size={16} /></Link>
             </div>
             <p className="hero-hashtag">#BuildingFirmOfTheFuture</p>
@@ -262,7 +262,7 @@ export function ContactPage() {
           <p className="hero-overline"><span className="status-dot" />Good work begins with a conversation</p>
           <h1>What could work<br /><span>better for you?</span></h1>
           <p>Tell us what you’re building, what feels stuck, or what you’d love to make possible. We’ll start with the problem and take it from there.</p>
-          <a className="button button-primary contact-email" href="mailto:tebohosrmoloi@gmail.com?subject=Let%E2%80%99s%20talk%20about%20my%20idea">Email T-Lab <ArrowUpRight aria-hidden="true" size={18} /></a>
+          <a id="contact-email" className="button button-primary contact-email" href="mailto:tebohosrmoloi@gmail.com?subject=Let%E2%80%99s%20talk%20about%20my%20idea">Email T-Lab <ArrowUpRight aria-hidden="true" size={18} /></a>
           <a className="contact-small-note contact-email-address" href="mailto:tebohosrmoloi@gmail.com">tebohosrmoloi@gmail.com</a>
         </div>
         <div className="contact-side-note"><span className="contact-side-mark"><Braces aria-hidden="true" size={30} strokeWidth={1.3} /></span><p>Have a rough idea?</p><p className="contact-side-large">That’s a<br />great place<br />to start.</p><span className="contact-side-hashtag">#BuildingFirmOfTheFuture</span></div>
@@ -280,7 +280,7 @@ export function FunderPage() {
           <p className="hero-overline"><span className="status-dot" />A board-level view of T-Lab</p>
           <h1>T-Lab builds<br /><span>better ways to work.</span></h1>
           <p>We turn business challenges into purposeful software, AI, data and automation—designed around the people and processes that make an organization work.</p>
-          <Link className="button button-primary funder-hero-cta" to="/contact">Discuss a business priority <ArrowUpRight aria-hidden="true" size={17} /></Link>
+          <Link className="button button-primary funder-hero-cta" to="/contact" hash="contact-email">Discuss a business priority <ArrowUpRight aria-hidden="true" size={17} /></Link>
         </div>
         <div className="funder-hero-capabilities" aria-label="T-Lab capabilities">
           {services.map((service) => {
@@ -345,7 +345,7 @@ export function FunderPage() {
 
       <section className="contact-strip contact-strip-compact funder-contact-strip">
         <div><p className="eyebrow">The next step</p><h2>Let’s explore a business<br /><span>priority together.</span></h2></div>
-        <Link className="button button-light" to="/contact">Start a conversation <ArrowUpRight aria-hidden="true" size={17} /></Link>
+        <Link className="button button-light" to="/contact" hash="contact-email">Start a conversation <ArrowUpRight aria-hidden="true" size={17} /></Link>
       </section>
     </SiteLayout>
   );
@@ -355,7 +355,7 @@ function ContactStrip({ compact = false }: { compact?: boolean }) {
   return (
     <section className={compact ? "contact-strip contact-strip-compact" : "contact-strip"}>
       <div><p className="eyebrow">Your next chapter can start here</p><h2>Let’s make a good idea<br /><span>work for your business.</span></h2></div>
-      <Link className="button button-light" to="/contact">Start a conversation <ArrowUpRight aria-hidden="true" size={17} /></Link>
+      <Link className="button button-light" to="/contact" hash="contact-email">Start a conversation <ArrowUpRight aria-hidden="true" size={17} /></Link>
     </section>
   );
 }
