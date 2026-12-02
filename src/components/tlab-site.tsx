@@ -133,8 +133,8 @@ export function HomePage() {
         <div className="hero-inner">
           <div className="hero-copy">
             <p className="hero-overline"><span className="status-dot" />Software for a world in motion</p>
-            <h1>Ideas are good.<br /><span>Simpler by design.</span></h1>
-            <p className="hero-description">We design and build thoughtful software, data and AI solutions that make work feel simpler—and create room for what comes next.</p>
+            <h1>Make work simpler.<br /><span>Make progress practical.</span></h1>
+            <p className="hero-description">T-Lab brings custom software, AI, data and automation together around real business needs—helping teams streamline work, use information clearly and make better-informed decisions.</p>
             <div className="hero-actions">
               <Link className="button button-primary" to="/contact" hash="contact-email">Let’s talk about your idea <ArrowUpRight aria-hidden="true" size={17} /></Link>
               <Link className="text-link text-link-light" to="/services">Explore what we do <ArrowRight aria-hidden="true" size={16} /></Link>
@@ -347,6 +347,68 @@ export function FunderPage() {
         <div><p className="eyebrow">The next step</p><h2>Let’s explore a business<br /><span>priority together.</span></h2></div>
         <Link className="button button-light" to="/contact" hash="contact-email">Start a conversation <ArrowUpRight aria-hidden="true" size={17} /></Link>
       </section>
+    </SiteLayout>
+  );
+}
+
+export function CaseStudiesPage() {
+  return (
+    <SiteLayout>
+      <section className="inner-hero case-study-hero">
+        <p className="hero-overline"><span className="status-dot" />T-Lab internal build · AI and service discovery</p>
+        <h1>From business challenge<br /><span>to a useful next step.</span></h1>
+        <p className="case-study-deck">T-Lab’s service finder helps a prospective client describe a business challenge, see a relevant service division and shape an inquiry they control.</p>
+        <div className="case-study-meta">
+          <div><span>Project</span><strong>T-Lab website</strong></div>
+          <div><span>Focus</span><strong>AI service recommendation</strong></div>
+          <div><span>For</span><strong>Prospective clients</strong></div>
+        </div>
+      </section>
+
+      <section className="case-study-flow-section">
+        <div className="case-study-flow-intro">
+          <span className="section-kicker"><span>01</span>THE EXPERIENCE</span>
+          <h2>One challenge.<br /><span>One useful next move.</span></h2>
+          <p>Visitors start with the business problem in their own words, rather than needing to know which technology or service to ask for.</p>
+        </div>
+        <div className="case-study-flow-steps">
+          <article className="case-study-flow-step">
+            <span className="case-study-step-number">01</span>
+            <Braces aria-hidden="true" />
+            <div><h3>Describe the challenge</h3><p>A visitor explains what feels stuck or what they want to improve.</p></div>
+          </article>
+          <article className="case-study-flow-step">
+            <span className="case-study-step-number">02</span>
+            <Blocks aria-hidden="true" />
+            <div><h3>Find a relevant division</h3><p>The tool recommends one of T-Lab’s four divisions and explains the match.</p></div>
+          </article>
+          <article className="case-study-flow-step">
+            <span className="case-study-step-number">03</span>
+            <ArrowUpRight aria-hidden="true" />
+            <div><h3>Shape an inquiry</h3><p>The visitor can edit the drafted message, copy it or open it in their email app. Nothing is sent automatically.</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section className="case-study-story">
+        <div className="case-study-story-heading">
+          <p className="eyebrow">The project, in brief</p>
+          <h2>Built around the visitor’s starting point.</h2>
+          <p>This internal T-Lab feature demonstrates a practical application of AI: guiding an initial conversation without replacing the person’s judgment.</p>
+        </div>
+        <div className="case-study-story-list">
+          <article><span>01 / Challenge</span><div><h3>Choosing where to begin</h3><p>A potential client may understand the business challenge but not know which of T-Lab’s software, AI, data or automation capabilities is the best starting point.</p></div></article>
+          <article><span>02 / Approach</span><div><h3>Start with the need</h3><p>The experience begins with a plain-language description, then connects it to T-Lab’s four defined service divisions.</p></div></article>
+          <article><span>03 / Solution</span><div><h3>Recommendation plus an editable draft</h3><p>An AI-powered service finder returns a relevant division, a short explanation and an inquiry draft the visitor can revise before taking any action.</p></div></article>
+          <article><span>04 / Working result</span><div><h3>A clearer first step</h3><p>The Services page now offers a guided path from a described challenge to a recommended division and a visitor-controlled inquiry. No client performance figures are claimed.</p></div></article>
+        </div>
+      </section>
+
+      <section className="case-study-next-step">
+        <div><p className="eyebrow">Start with your priority</p><h2>What could work<br /><span>better for your team?</span></h2></div>
+        <Link className="button button-primary" to="/services" hash="service-finder">Find a service fit <ArrowUpRight aria-hidden="true" size={17} /></Link>
+      </section>
+      <ContactStrip compact />
     </SiteLayout>
   );
 }
