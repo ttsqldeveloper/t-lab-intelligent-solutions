@@ -35,6 +35,7 @@ const services = serviceDivisions.map((division, index) => ({
 const navigation = [
   { label: "Home", to: "/" as const },
   { label: "Services", to: "/services" as const },
+  { label: "Case studies", to: "/case-studies" as const },
   { label: "For funders", to: "/funder" as const },
   { label: "Our founder", to: "/about" as const },
   { label: "Contact", to: "/contact" as const },
@@ -174,6 +175,24 @@ export function HomePage() {
           <Link className="text-link services-all-link" to="/services">See all services <ArrowRight aria-hidden="true" size={16} /></Link>
         </div>
         <div className="service-grid">{services.map((service) => <ServiceCard key={service.number} service={service} />)}</div>
+      </section>
+
+      <section className="case-study-preview">
+        <div className="case-study-preview-inner">
+          <div className="case-study-preview-copy">
+            <p className="eyebrow">Featured project · Carpentry Shop</p>
+            <h2>Keep order progress<br /><span>clear and visible.</span></h2>
+            <p>A focused web application for managing carpentry orders and tracking whether each one is complete.</p>
+            <Link className="text-link text-link-light" to="/case-studies">Read the case study <ArrowRight aria-hidden="true" size={16} /></Link>
+          </div>
+          <div className="case-study-preview-flow" role="img" aria-label="Order placed, progress tracked, completion recorded">
+            <div><span>01</span><strong>Order placed</strong></div>
+            <ArrowRight aria-hidden="true" />
+            <div><span>02</span><strong>Progress tracked</strong></div>
+            <ArrowRight aria-hidden="true" />
+            <div><span>03</span><strong>Completion recorded</strong></div>
+          </div>
+        </div>
       </section>
 
       <section className="home-founder-band">
@@ -355,37 +374,37 @@ export function CaseStudiesPage() {
   return (
     <SiteLayout>
       <section className="inner-hero case-study-hero">
-        <p className="hero-overline"><span className="status-dot" />T-Lab internal build · AI and service discovery</p>
-        <h1>From business challenge<br /><span>to a useful next step.</span></h1>
-        <p className="case-study-deck">T-Lab’s service finder helps a prospective client describe a business challenge, see a relevant service division and shape an inquiry they control.</p>
+        <p className="hero-overline"><span className="status-dot" />Featured project · Carpentry Shop</p>
+        <h1>Keep order progress<br /><span>clear and visible.</span></h1>
+        <p className="case-study-deck">A web application for managing carpentry orders and tracking their completion status. Completion email notifications are described in the project, but email sending is currently inactive.</p>
         <div className="case-study-meta">
-          <div><span>Project</span><strong>T-Lab website</strong></div>
-          <div><span>Focus</span><strong>AI service recommendation</strong></div>
-          <div><span>For</span><strong>Prospective clients</strong></div>
+          <div><span>Project</span><strong>Carpentry Shop</strong></div>
+          <div><span>Focus</span><strong>Order tracking</strong></div>
+          <div><span>Built with</span><strong>.NET Core 6 · SQLite</strong></div>
         </div>
       </section>
 
       <section className="case-study-flow-section">
         <div className="case-study-flow-intro">
           <span className="section-kicker"><span>01</span>THE EXPERIENCE</span>
-          <h2>One challenge.<br /><span>One useful next move.</span></h2>
-          <p>Visitors start with the business problem in their own words, rather than needing to know which technology or service to ask for.</p>
+          <h2>Order work,<br /><span>easy to follow.</span></h2>
+          <p>The project focuses on the everyday job of managing carpentry orders and seeing whether work is complete.</p>
         </div>
         <div className="case-study-flow-steps">
           <article className="case-study-flow-step">
             <span className="case-study-step-number">01</span>
             <Braces aria-hidden="true" />
-            <div><h3>Describe the challenge</h3><p>A visitor explains what feels stuck or what they want to improve.</p></div>
+            <div><h3>Manage an order</h3><p>Keep carpentry orders in a dedicated web application.</p></div>
           </article>
           <article className="case-study-flow-step">
             <span className="case-study-step-number">02</span>
             <Blocks aria-hidden="true" />
-            <div><h3>Find a relevant division</h3><p>The tool recommends one of T-Lab’s four divisions and explains the match.</p></div>
+            <div><h3>Track completion</h3><p>Record whether the order is complete so its progress is easier to follow.</p></div>
           </article>
           <article className="case-study-flow-step">
             <span className="case-study-step-number">03</span>
             <ArrowUpRight aria-hidden="true" />
-            <div><h3>Shape an inquiry</h3><p>The visitor can edit the drafted message, copy it or open it in their email app. Nothing is sent automatically.</p></div>
+            <div><h3>Plan a completion notice</h3><p>The project includes a completion notification concept; its email-sending capability is currently inactive.</p></div>
           </article>
         </div>
       </section>
@@ -393,20 +412,20 @@ export function CaseStudiesPage() {
       <section className="case-study-story">
         <div className="case-study-story-heading">
           <p className="eyebrow">The project, in brief</p>
-          <h2>Built around the visitor’s starting point.</h2>
-          <p>This internal T-Lab feature demonstrates a practical application of AI: guiding an initial conversation without replacing the person’s judgment.</p>
+          <h2>A practical answer to an everyday workflow.</h2>
+          <p>Carpentry Shop was built around order management and completion tracking rather than serving as a technology demo. No measured time or cost savings are claimed.</p>
         </div>
         <div className="case-study-story-list">
-          <article><span>01 / Challenge</span><div><h3>Choosing where to begin</h3><p>A potential client may understand the business challenge but not know which of T-Lab’s software, AI, data or automation capabilities is the best starting point.</p></div></article>
-          <article><span>02 / Approach</span><div><h3>Start with the need</h3><p>The experience begins with a plain-language description, then connects it to T-Lab’s four defined service divisions.</p></div></article>
-          <article><span>03 / Solution</span><div><h3>Recommendation plus an editable draft</h3><p>An AI-powered service finder returns a relevant division, a short explanation and an inquiry draft the visitor can revise before taking any action.</p></div></article>
-          <article><span>04 / Working result</span><div><h3>A clearer first step</h3><p>The Services page now offers a guided path from a described challenge to a recommended division and a visitor-controlled inquiry. No client performance figures are claimed.</p></div></article>
+          <article><span>01 / Challenge</span><div><h3>Keep orders moving</h3><p>Employees needed a practical way to manage carpentry orders and track whether each order was complete.</p></div></article>
+          <article><span>02 / Approach</span><div><h3>Focus on the order lifecycle</h3><p>The application centers on the work itself: recording carpentry orders and keeping completion status visible.</p></div></article>
+          <article><span>03 / Solution</span><div><h3>A focused order-tracking web app</h3><p>Built with .NET Core 6 and SQLite, the web application manages carpentry orders and records whether they are complete.</p></div></article>
+          <article><span>04 / Working result</span><div><h3>Order status in one place</h3><p>The delivered functionality is order management and completion tracking. Email sending is inactive, and no performance figures are claimed.</p></div></article>
         </div>
       </section>
 
       <section className="case-study-next-step">
         <div><p className="eyebrow">Start with your priority</p><h2>What could work<br /><span>better for your team?</span></h2></div>
-        <Link className="button button-primary" to="/services" hash="service-finder">Find a service fit <ArrowUpRight aria-hidden="true" size={17} /></Link>
+        <Link className="button button-primary" to="/contact" hash="contact-email">Talk through a challenge <ArrowUpRight aria-hidden="true" size={17} /></Link>
       </section>
       <ContactStrip compact />
     </SiteLayout>
