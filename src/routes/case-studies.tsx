@@ -6,9 +6,9 @@ export const Route = createFileRoute("/case-studies")({
   head: () => ({
     meta: [
       { title: "Case Studies | T-Lab Custom Software" },
-      { name: "description", content: "Explore T-Lab’s Carpentry Shop case study: a practical web application for managing carpentry orders and tracking completion status." },
-      { property: "og:title", content: "Carpentry Shop Case Study | T-Lab" },
-      { property: "og:description", content: "A focused web application for managing carpentry orders and tracking completion, with no unverified performance claims." },
+      { name: "description", content: "Explore T-Lab portfolio stories: Carpentry Shop order tracking and Farm Wise Helper, a farming guidance companion shaped around farm type and region." },
+      { property: "og:title", content: "T-Lab Case Studies | Practical Software Projects" },
+      { property: "og:description", content: "See how T-Lab projects address practical workflows in carpentry order tracking and small-scale farming guidance." },
       { property: "og:type", content: "article" },
       { name: "twitter:card", content: "summary_large_image" },
     ],

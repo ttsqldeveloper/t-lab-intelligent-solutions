@@ -423,6 +423,29 @@ export function CaseStudiesPage() {
         </div>
       </section>
 
+      <section className="case-study-secondary">
+        <div className="case-study-secondary-intro">
+          <div className="case-study-secondary-copy">
+            <p className="eyebrow">Portfolio project · Farm Wise Helper</p>
+            <h2>Farming guidance shaped<br /><span>around the farm.</span></h2>
+            <p>A farming companion for beginner and small-scale farmers, with guidance tailored to farm type and climate region.</p>
+          </div>
+          <div className="case-study-secondary-flow" role="img" aria-label="Farm profile, local context, tailored farming guidance">
+            <div><span>01</span><strong>Farm profile</strong></div>
+            <ArrowRight aria-hidden="true" />
+            <div><span>02</span><strong>Region and farm type</strong></div>
+            <ArrowRight aria-hidden="true" />
+            <div><span>03</span><strong>Tailored guidance</strong></div>
+          </div>
+        </div>
+        <div className="case-study-story-list farmwise-case-story-list">
+          <article><span>01 / Challenge</span><div><h3>Advice needs local context</h3><p>Farmers benefit from guidance that reflects their farm type and climate region rather than a one-size-fits-all starting point.</p></div></article>
+          <article><span>02 / Approach</span><div><h3>Begin with the farmer’s profile</h3><p>The app captures farm type and regional context so the experience can organize relevant crop or livestock guidance.</p></div></article>
+          <article><span>03 / Solution</span><div><h3>A companion for everyday planning</h3><p>The project combines a personalized dashboard, AI-assisted chat, farm-task reminders and multi-region crop and livestock guidance.</p></div></article>
+          <article><span>04 / Working result</span><div><h3>Guidance and reminders in one app</h3><p>A full-stack web application brings farm profiles, practical guidance and reminders together. No farm-level results or impact figures are claimed.</p></div></article>
+        </div>
+      </section>
+
       <section className="case-study-next-step">
         <div><p className="eyebrow">Start with your priority</p><h2>What could work<br /><span>better for your team?</span></h2></div>
         <Link className="button button-primary" to="/contact" hash="contact-email">Talk through a challenge <ArrowUpRight aria-hidden="true" size={17} /></Link>
